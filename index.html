@@ -47,6 +47,27 @@ h2{font-size:clamp(34px,4.4vw,52px)}
 .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+/* ===== audit fixes ===== */
+.hero h1 span{padding-bottom:.14em;margin-bottom:-.14em}
+.soc{flex-wrap:wrap}
+.soc a{white-space:nowrap}
+@media(max-width:600px){
+  .hero{padding:28px 0 56px}
+  .hero h1{font-size:clamp(40px,12.5vw,58px);line-height:1.12}
+  .media{height:auto;aspect-ratio:4/5}
+  .vcard{width:42%}
+  .proof{gap:18px;flex-wrap:wrap}
+  .cta .btn{flex:1 1 100%}
+  .fcols{grid-template-columns:1fr 1fr}
+  .fcols .brand{grid-column:1/-1}
+  .sec{padding:72px 0}
+  .row-head{flex-wrap:wrap}
+  .ann{font-size:12px}
+  .lbx{top:10px;right:10px}
+  .stage{height:460px}
+  .formcard{height:860px}
+}
+
 </style>
 </head>
 <body>
@@ -320,7 +341,7 @@ header.scrolled{border-color:#E6D6B8;box-shadow:0 8px 30px -20px rgba(42,30,30,.
 </style>
 <section class="sec craft">
   <div class="wrap">
-    <div class="box ph rv"><img src="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp" alt="Rehni midnight heritage co-ord"></div>
+    <div class="box ph rv"><video muted loop playsinline autoplay preload="metadata" src="videos/craft.mp4" poster="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp"></video></div>
     <div class="rv d1">
       <p class="eyebrow">Behind the stitch</p>
       <h2>Made by our own hands, start to finish.</h2>
@@ -435,11 +456,11 @@ const coords = [
   {n:'Rehni Maroon & Navy Paisley Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785138801_dfa97ffb826c40a9b945-1785138801.webp', v:''},
   {n:'Rehni Black Floral & Stripe Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785138865_f84fcb8ccf6fa4db148f-1785138865.webp', v:''},
   {n:'Rehni Royal Navy Paisley Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785139313_4a0de89772b06778ed73-1785139313.webp', v:''},
-  {n:'Rehni Midnight Heritage Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp', v:''},
+  {n:'Rehni Midnight Heritage Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp', v:'videos/rehni-midnight-heritage-co-ord.mp4'},
 ];
-const kurta = {n:'Green Floral Embroidered Kurta', p:'₹1,299', w:'₹1,899', img:IMG+'product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp', v:''};
-const HERO_VIDEO = '';   // e.g. 'videos/hero.mp4' (plays inside the arch)
-const CARD_VIDEO = '';   // small "Watch it move" card in the hero
+const kurta = {n:'Green Floral Embroidered Kurta', p:'₹1,299', w:'₹1,899', img:IMG+'product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp', v:'videos/rehni-green-floral-embroidered-kurta.mp4'};
+const HERO_VIDEO = 'videos/hero.mp4';   // e.g. 'videos/hero.mp4' (plays inside the arch)
+const CARD_VIDEO = 'videos/rehni-midnight-heritage-co-ord.mp4';   // small "Watch it move" card in the hero
 const kidsImgs = ['rehni/product/items/1784533340_a2ba7f9a151cc687a222.webp','rehni/product/items/1784533365_3a69580d9274a6e64c8e.webp','rehni/product/items/1784533463_efaeedfee536e27f8788.webp'];
 /* any broken photo shows a neat placeholder */
 addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&t.parentElement)t.parentElement.classList.add('noimg');},true);
@@ -476,7 +497,7 @@ document.getElementById('prodGrid').innerHTML = coords.map((c,k)=>`
   </article>`).join('');
 
 const all = [...coords, kurta];
-const reelItems = [coords[3], kurta, ...kidsImgs.slice(0,3).map((p,i)=>({n:['NYD Girls Yellow Floral Shirt Dress','NYD Skater Alligator Co-ord','NYD Mint Space Print Night Suit'][i], p:'₹599', w:'₹999', img:IMG+p, v:''}))];
+const reelItems = [coords[3], kurta, ...kidsImgs.slice(0,3).map((p,i)=>({n:['NYD Girls Yellow Floral Shirt Dress','NYD Skater Alligator Co-ord','NYD Mint Space Print Night Suit'][i], p:'₹599', w:'₹999', img:IMG+p, v:['videos/nyd-girls-yellow-floral-shirt-dress.mp4','videos/nyd-skater-alligator-boys-cotton-set.mp4','videos/nyd-kids-mint-green-space-night-suit.mp4'][i]}))];
 all.push(...reelItems.slice(2));
 document.getElementById('reels').innerHTML = reelItems.map(c=>[c,all.indexOf(c)]).map(([c,k])=>`
   <div class="reel ph" data-i="${k}" role="button" tabindex="0" aria-label="Play ${esc(c.n)}">${media(c,'auto')}<span class="play">▶</span><a class="btn btn-light" href="#" data-open="${k}">Shop this look</a></div>`).join('');
