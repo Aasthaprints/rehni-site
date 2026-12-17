@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehni · Design your ethnicity</title>
+<meta name="description" content="Rehni: natural crepe co-ords, embroidered kurtas and festive sets. Order online or on WhatsApp.">
+<link rel="icon" href="https://cms.microhub.in/uploads/client/1783318380_6e8b54b5f8a80bc845ea.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ================= EDIT HERE ================= */
+:root{
+  --ivory:#F8F2E8; --paper:#FFFDF9; --sand:#EFE4D2; --peach:#FCEFD9;
+  --red:#8E2424; --deep:#5A1418; --gold:#B8914F; --ink:#2A1E1E; --muted:#6E625C; --cream:#F4E6D0;
+  --wa:#25D366;
+  --serif:'Playfair Display',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 var(--sans);color:var(--ink);background:var(--ivory);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1248px;margin:auto;padding:0 24px}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--red);line-height:1.08}
+h2{font-size:clamp(34px,4.4vw,52px)}
+.lede{color:var(--muted);font-size:17px;max-width:520px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;font:600 15px/1 var(--sans);letter-spacing:.02em;border:1.5px solid transparent;cursor:pointer;transition:transform .35s var(--ease),background .3s,color .3s,box-shadow .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 30px -12px rgba(142,36,36,.6)}
+.btn-red:hover{background:var(--deep)}
+.btn-line{border-color:var(--red);color:var(--red)}
+.btn-line:hover{background:var(--red);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.wa-ico{width:18px;height:18px;flex:none}
+.ph{background:var(--sand)}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ ANNOUNCEMENT + BORDER ============ -->
+<style>
+.ann{background:var(--red);color:#fff;text-align:center;font-size:13px;letter-spacing:.04em;padding:9px 16px}
+.zig{height:10px;background:linear-gradient(135deg,var(--red) 25%,transparent 25%) -5px 0/10px 10px,linear-gradient(225deg,var(--red) 25%,transparent 25%) -5px 0/10px 10px;background-color:var(--ivory)}
+</style>
+<div class="ann">New season is live &nbsp;·&nbsp; Order on WhatsApp: <a href="https://wa.me/919355440654" style="text-decoration:underline">+91 93554 40654</a></div>
+<div class="zig" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<style>
+header{position:sticky;top:0;z-index:50;background:rgba(248,242,232,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{border-color:#E6D6B8;box-shadow:0 8px 30px -20px rgba(42,30,30,.4)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+.nav ul{display:flex;gap:30px;list-style:none;font:500 14px var(--sans)}
+.nav ul a{position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1)}
+.logo img{height:46px;width:auto;object-fit:contain}
+.icons{display:flex;justify-content:flex-end;gap:6px}
+.icons a{width:44px;height:44px;display:grid;place-items:center;border-radius:999px;transition:background .3s}
+.icons a:hover{background:var(--sand)}
+.icons svg{width:22px;height:22px}
+.burger{display:none}
+@media(max-width:860px){.nav ul{display:none}.burger{display:grid}.nav{grid-template-columns:auto 1fr auto}.logo{justify-self:center}}
+</style>
+<header id="hdr">
+  <div class="wrap nav">
+    <ul>
+      <li><a href="#shop">Co-ord Sets</a></li><li><a href="#shop">Kurta Sets</a></li><li><a href="#cats">Indo-Western</a></li><li><a href="#nyd">NYD Kids</a></li>
+    </ul>
+    <a class="icons burger" href="#cats" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="#2A1E1E" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    <a class="logo" href="#top" aria-label="Rehni home"><img src="https://cms.microhub.in/uploads/client/1783318380_6e8b54b5f8a80bc845ea.png" alt="Rehni"></a>
+    <div class="icons">
+      <a href="#" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="#2A1E1E" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7.5"/><path d="M21 21l-4.3-4.3"/></svg></a>
+      <a href="#" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="#2A1E1E" stroke-width="1.6" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+      <a href="#" aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="#2A1E1E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7zM9 7a3 3 0 0 1 6 0"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;overflow:hidden;padding:56px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23E6D6B8' stroke-width='1.3'%3E%3Cellipse cx='32' cy='25' rx='3.2' ry='5.5'/%3E%3Cellipse cx='32' cy='39' rx='3.2' ry='5.5'/%3E%3Cellipse cx='25' cy='32' rx='5.5' ry='3.2'/%3E%3Cellipse cx='39' cy='32' rx='5.5' ry='3.2'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='1.8' fill='%23D9C39A'/%3E%3C/svg%3E");-webkit-mask:linear-gradient(90deg,transparent 0,#000 55%);mask:linear-gradient(90deg,transparent 0,#000 55%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(52px,7vw,92px);margin:20px 0 14px;letter-spacing:-.01em}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+.hero h1 span:nth-child(2) i{animation-delay:.12s}
+@keyframes up{to{transform:none}}
+.hero .tag{font:italic 400 26px var(--serif);margin-bottom:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.proof{display:flex;gap:40px;margin-top:40px}
+.proof b{display:block;font:600 24px var(--serif);color:var(--red)}
+.proof small{font-size:13px;color:var(--muted)}
+.media{position:relative;height:640px}
+.arch{border-radius:999px 999px 10px 10px;overflow:hidden;outline:2px solid var(--gold);outline-offset:6px}
+.media .arch{position:absolute;left:0;top:0;width:76%;height:96%}
+.media .arch img{transform:scale(1.08);animation:breathe 14s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scale(1)}}
+.vcard{position:absolute;right:0;bottom:0;width:210px;background:#fff;border-radius:18px;padding:8px;box-shadow:0 30px 60px -24px rgba(60,20,10,.4);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.vcard .v{aspect-ratio:3/4;border-radius:12px;overflow:hidden}
+.vcard p{display:flex;align-items:center;gap:8px;font:600 12px var(--sans);padding:10px 6px 4px}
+.vcard p::before{content:"";width:8px;height:8px;border-radius:50%;background:#E0413A;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.media{height:520px;order:-1}.proof{gap:24px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">New season · 2026</p>
+      <h1><span><i>Design your</i></span><span><i>ethnicity.</i></span></h1>
+      <p class="tag rv d1">Woven into elegance.</p>
+      <p class="lede rv d2">Natural crepe co-ords, embroidered kurtas and festive sets, cut to drape beautifully and made to be worn again and again.</p>
+      <div class="cta rv d3">
+        <a class="btn btn-red" href="#shop">Shop the collection</a>
+        <a class="btn btn-line wa" data-msg="Hi Rehni, I'd like to place an order." href="https://wa.me/919355440654"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Order on WhatsApp</a>
+      </div>
+      <div class="proof rv d3">
+        <div><b>In-house</b><small>Cut &amp; stitched</small></div>
+        <div><b>Quick</b><small>Dispatch</small></div>
+        <div><b>Easy</b><small>Exchanges</small></div>
+      </div>
+    </div>
+    <div class="media">
+      <div class="arch ph"><img src="https://rehni.in/assets/image/hero_img.jpeg" alt="Rehni festive look"></div>
+      <div class="vcard"><div class="v ph"><img src="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1785138801_dfa97ffb826c40a9b945-1785138801.webp" alt="Maroon and navy paisley co-ord"></div><p>Watch it move</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<style>
+.marq{background:var(--red);overflow:hidden;padding:16px 0}
+.marq div{display:flex;gap:40px;width:max-content;animation:mq 28s linear infinite;font:italic 400 21px var(--serif);color:var(--cream);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<!-- ============ CATEGORIES ============ -->
+<style>
+.sec{padding:104px 0}
+.head{text-align:center;margin-bottom:48px}
+.head h2{margin-top:14px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.cat{text-align:center}
+.cat .arch{aspect-ratio:3/4.2;margin-bottom:20px;outline-color:transparent;transition:outline-color .4s}
+.cat img{transition:transform 1.2s var(--ease)}
+.cat:hover img{transform:scale(1.07)}
+.cat:hover .arch{outline-color:var(--gold)}
+.cat h3{font-size:23px;color:var(--ink)}
+.cat span{font:500 13px var(--sans);letter-spacing:.08em;color:var(--red)}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="cats">
+  <div class="wrap">
+    <div class="head rv"><p class="eyebrow">Explore</p><h2>Shop by category</h2></div>
+    <div class="cats" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ============ BESTSELLERS ============ -->
+<style>
+.paper{background:var(--paper)}
+.row-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+.row-head h2{margin-top:12px}
+.link{font:500 14px var(--sans);color:var(--red);letter-spacing:.06em}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.card{cursor:pointer}
+.card .m{position:relative;aspect-ratio:3/4;border-radius:10px;overflow:hidden}
+.card .m img{transition:transform 1.4s var(--ease)}
+.card:hover .m img{transform:scale(1.08)}
+.chip{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 12px;font:600 11px var(--sans);display:flex;gap:6px;align-items:center}
+.chip::before{content:"▶";color:var(--red);font-size:9px}
+.off{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;border-radius:999px;padding:5px 10px;font:600 11px var(--sans)}
+.soldout{position:absolute;inset:auto 12px 76px auto;background:var(--ink);color:#fff;border-radius:999px;padding:5px 10px;font:600 11px var(--sans)}
+.acts{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;transform:translateY(130%);transition:transform .5s var(--ease)}
+.card:hover .acts,.card:focus-within .acts{transform:none}
+.acts .btn{min-height:44px;padding:0 16px;font-size:13px;flex:1}
+.acts .wa-btn{flex:none;width:44px;padding:0;background:var(--wa);color:#fff}
+.card h3{font:400 17px/1.35 var(--serif);color:var(--ink);margin:14px 0 6px}
+.price{display:flex;gap:10px;align-items:baseline}
+.price b{color:var(--red);font-weight:600}
+.price s{color:var(--muted);font-size:14px}
+@media(hover:none){.acts{transform:none}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+</style>
+<section class="sec paper" id="shop">
+  <div class="wrap">
+    <div class="row-head rv"><div><p class="eyebrow">Most loved</p><h2>The co-ord edit</h2></div><a class="link" href="#">View all →</a></div>
+    <div class="grid" id="prodGrid"></div>
+  </div>
+</section>
+
+<!-- ============ DETAIL ZOOM ============ -->
+<style>
+.zoom{background:var(--deep);color:var(--cream)}
+.zoom .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+.zbox{aspect-ratio:8/7;border-radius:14px;overflow:hidden}
+.zbox img{transform:scale(var(--z,1));transform-origin:55% 40%;transition:transform .1s linear}
+.zoom h2{color:#fff;margin:14px 0 30px}
+.pt{display:flex;gap:18px;padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}
+.pt em{font:italic 400 22px var(--serif);color:var(--gold)}
+.pt h3{font-size:22px;color:#fff}
+.pt p{font-size:15px;opacity:.8}
+@media(max-width:900px){.zoom .wrap{grid-template-columns:1fr;gap:40px}}
+</style>
+<section class="sec zoom" id="zoom">
+  <div class="wrap">
+    <div class="zbox ph"><img id="zimg" src="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1785138801_dfa97ffb826c40a9b945-1785138801.webp" alt="Close-up of paisley co-ord fabric"></div>
+    <div>
+      <p class="eyebrow">Look closer</p>
+      <h2>Every motif,<br>placed by hand.</h2>
+      <div class="pt rv"><em>01</em><div><h3>Natural crepe</h3><p>Soft, breathable, and falls in clean lines.</p></div></div>
+      <div class="pt rv d1"><em>02</em><div><h3>Heritage paisley</h3><p>Rich paisley that reads beautifully up close.</p></div></div>
+      <div class="pt rv d2"><em>03</em><div><h3>Relaxed tailoring</h3><p>Room to move, sharp enough to dress up.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 360 SPOTLIGHT ============ -->
+<style>
+.spot .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.stage{position:relative;height:620px;perspective:1200px;cursor:grab;touch-action:pan-y;user-select:none}
+.stage:active{cursor:grabbing}
+.turn{position:absolute;left:50%;top:20px;width:360px;height:520px;margin-left:-180px;transform-style:preserve-3d;transition:transform .2s ease-out}
+.turn img{border-radius:12px;box-shadow:0 40px 60px -30px rgba(42,30,30,.5);pointer-events:none}
+.disc{position:absolute;left:10%;right:10%;bottom:30px;height:90px;border-radius:50%;background:radial-gradient(closest-side,#E6D6B8,var(--sand) 70%,transparent)}
+.hint{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);background:#fff;border-radius:999px;padding:10px 18px;font:600 13px var(--sans);box-shadow:0 10px 30px -12px rgba(0,0,0,.25);white-space:nowrap}
+.spot h2{margin:14px 0 18px}
+.spot .price b{font-size:26px}.spot .price s{font-size:18px}
+.save{background:#F1DADA;color:var(--red);border-radius:999px;padding:4px 10px;font:600 12px var(--sans)}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.sizes button{min-width:48px;height:44px;border-radius:999px;border:1px solid #D8CBB8;background:none;font:500 14px var(--sans);cursor:pointer;transition:.25s}
+.sizes button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media(max-width:900px){.spot .wrap{grid-template-columns:1fr;gap:20px}.stage{height:520px}.turn{width:280px;height:420px;margin-left:-140px}}
+</style>
+<section class="sec spot" id="spot">
+  <div class="wrap">
+    <div class="stage" id="stage" aria-label="Drag to rotate product">
+      <div class="disc"></div>
+      <div class="turn ph" id="turn"><img src="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp" alt="Green floral embroidered kurta"></div>
+      <div class="hint">⟲ &nbsp;Drag to turn · 360°</div>
+    </div>
+    <div class="rv">
+      <p class="eyebrow">In the spotlight</p>
+      <h2>Green Floral<br>Embroidered Kurta</h2>
+      <div class="price"><b>₹1,299</b><s>₹1,899</s><span class="save">Save 32%</span></div>
+      <p class="lede" style="margin-top:18px">Fine threadwork on a breezy green base, paired with a matching bottom. Turn it around to see the back neckline and hem details.</p>
+      <div class="sizes" id="sizes"><button>S</button><button aria-pressed="true">M</button><button>L</button><button>XL</button><button>XXL</button></div>
+      <div class="cta" style="margin-top:0">
+        <a class="btn btn-red" href="#">Add to bag</a>
+        <a class="btn btn-wa wa" data-msg="Hi Rehni, I'd like to order the Green Floral Embroidered Kurta (₹1,299)." href="https://wa.me/919355440654"><svg class="wa-ico"><use href="#wa"/></svg>Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REELS ============ -->
+<style>
+.reels{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.reels::-webkit-scrollbar{display:none}
+.reel{position:relative;flex:0 0 232px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;scroll-snap-align:start}
+.reel img{transition:transform 6s linear}
+.reel:hover img{transform:scale(1.15)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.55))}
+.reel .play{position:absolute;top:12px;left:12px;z-index:1;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.88);display:grid;place-items:center;color:var(--red);font-size:12px}
+.reel .btn{position:absolute;z-index:1;left:12px;bottom:12px;min-height:38px;padding:0 14px;font-size:12px}
+</style>
+<section class="sec paper">
+  <div class="wrap">
+    <div class="head rv"><p class="eyebrow">Watch &amp; shop</p><h2>Seen on Rehni</h2><p class="lede" style="margin:12px auto 0">Tap a reel, see it move, and shop the exact look.</p></div>
+    <div class="reels" id="reels"></div>
+  </div>
+</section>
+
+<!-- ============ NYD ============ -->
+<style>
+.nyd{background:var(--peach)}
+.nyd .wrap{display:grid;grid-template-columns:.9fr 1.4fr;gap:56px;align-items:center}
+.nyd h2{margin:14px 0 16px}
+.kids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.kids a{aspect-ratio:3/4;border-radius:14px;overflow:hidden}
+.kids img{transition:transform 1.2s var(--ease)}.kids a:hover img{transform:scale(1.06)}
+@media(max-width:900px){.nyd .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec nyd" id="nyd">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">From our kids label</p>
+      <h2>Little ones,<br>too. Meet NYD.</h2>
+      <p class="lede">Playful prints in 100% cotton: shirt dresses, co-ords and night suits for the little ones.</p>
+      <div class="price" style="margin:18px 0 26px"><b style="font:600 26px var(--serif)">From ₹599</b><s>₹999</s></div>
+      <a class="btn btn-red" href="#">Shop NYD</a>
+    </div>
+    <div class="kids" id="kids"></div>
+  </div>
+</section>
+
+<!-- ============ CRAFT ============ -->
+<style>
+.craft .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+.craft .box{aspect-ratio:6/5;border-radius:14px;overflow:hidden}
+.craft h2{margin:14px 0 18px}
+@media(max-width:900px){.craft .wrap{grid-template-columns:1fr;gap:36px}}
+</style>
+<section class="sec craft">
+  <div class="wrap">
+    <div class="box ph rv"><img src="https://cms.microhub.in/uploads/organisation/002189791805/product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp" alt="Rehni midnight heritage co-ord"></div>
+    <div class="rv d1">
+      <p class="eyebrow">Behind the stitch</p>
+      <h2>Made by our own hands, start to finish.</h2>
+      <p class="lede">Every Rehni piece is cut, stitched and finished in our own unit by Aastha Prints. No middlemen, so we get to obsess over every seam, and you get fair prices.</p>
+      <div class="cta"><a class="btn btn-line" href="#">Watch the film</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<style>
+.trust{background:var(--sand);padding:36px 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.trust h3{font-size:19px}.trust p{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="trust"><div class="wrap">
+  <div><h3>Easy exchanges</h3><p>If the size is off, swap it</p></div>
+  <div><h3>Quick dispatch</h3><p>Packed with care, shipped fast</p></div>
+  <div><h3>Secure checkout</h3><p>UPI, cards, netbanking</p></div>
+  <div><h3>Order on WhatsApp</h3><p>Talk to us, we reply fast</p></div>
+</div></div>
+
+<!-- ============ JOIN (Apps Script form) ============ -->
+<style>
+.join{background:var(--red);color:#fff}
+.join .wrap{display:grid;grid-template-columns:1fr 480px;gap:80px;align-items:center}
+.join h2{color:#fff;margin:14px 0 16px}
+.join .lede{color:var(--cream)}
+.formcard{background:var(--ivory);border-radius:18px;overflow:hidden;height:760px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.formcard iframe{width:100%;height:100%;border:0}
+@media(max-width:900px){.join .wrap{grid-template-columns:1fr;gap:36px}.formcard{height:820px}}
+</style>
+<section class="sec join" id="join">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">The Rehni circle</p>
+      <h2>First look at every<br>new drop.</h2>
+      <p class="lede">Join once and we'll send new arrivals, private offers and festive previews on WhatsApp. No spam, unsubscribe anytime.</p>
+    </div>
+    <div class="formcard"><iframe loading="lazy" title="Join the Rehni family" src="https://script.google.com/macros/s/AKfycbyiKXR7YOr0MzhgMs4k3RmmbUJDBn7jLPkaOGKe-5dZztPt7OccR30uOGM79m3WHbsk/exec"></iframe></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:var(--deep);color:var(--cream);padding:72px 0 28px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{font:600 18px var(--serif);color:#fff;margin-bottom:14px}
+footer li{list-style:none;margin:8px 0;font-size:14px;opacity:.85}
+footer li a:hover{opacity:1;text-decoration:underline}
+.brand b{font:600 32px var(--serif);letter-spacing:.2em;color:#fff}
+.soc{display:flex;gap:10px;margin-top:18px}
+.soc a{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.12);font:500 13px var(--sans);color:#fff}
+.soc a.w{background:var(--wa)}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;opacity:.65}
+@media(max-width:900px){.fcols{grid-template-columns:1fr 1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div class="brand"><b>REHNI</b><p style="margin-top:10px;font-size:14px;opacity:.85;max-width:280px">Design your ethnicity. Made in Greater Noida by Aastha Prints.</p>
+        <div class="soc"><a class="w wa" data-msg="Hi Rehni!" href="https://wa.me/919355440654"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp</a><a href="https://instagram.com/rehni.fashion">@rehni.fashion</a></div></div>
+      <div><h4>Shop</h4><ul><li><a href="#">Co-ord Sets</a></li><li><a href="#">Kurta Sets</a></li><li><a href="#">Indo-Western</a></li><li><a href="#">Kurti &amp; Bottom</a></li><li><a href="#">NYD Kids</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#">Track order</a></li><li><a href="#">Exchange policy</a></li><li><a href="#">Shipping policy</a></li><li><a href="#">Size guide</a></li><li><a href="#">Contact us</a></li></ul></div>
+      <div><h4>Policies</h4><ul><li><a href="#">Terms &amp; conditions</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Cancellation &amp; refund</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Rehni · Aastha Prints</span><span>UPI · Visa · Mastercard · RuPay</span></div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<style>
+.fab{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;font:600 14px var(--sans);box-shadow:0 14px 34px -10px rgba(0,0,0,.35);transition:transform .35s var(--ease)}
+.fab:hover{transform:translateY(-3px) scale(1.02)}
+@media(max-width:600px){.fab span{display:none}.fab{padding:0;width:56px;justify-content:center}}
+</style>
+<a class="fab wa" data-msg="Hi Rehni, I'd like to place an order." href="https://wa.me/919355440654" aria-label="Order on WhatsApp"><svg class="wa-ico" style="width:22px;height:22px"><use href="#wa"/></svg><span>Order on WhatsApp</span></a>
+
+<!-- ============ LIGHTBOX (reels / quick view) ============ -->
+<style>
+.lb{position:fixed;inset:0;z-index:80;background:rgba(20,10,10,.72);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex;animation:fade .35s var(--ease)}
+@keyframes fade{from{opacity:0}}
+.lbox{display:grid;grid-template-columns:minmax(0,360px) minmax(0,340px);gap:28px;background:var(--ivory);border-radius:20px;padding:20px;max-height:92vh;overflow:auto;animation:pop .45s var(--ease)}
+@keyframes pop{from{transform:translateY(20px) scale(.97)}}
+.lbm{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--sand)}
+.lbi{display:flex;flex-direction:column;gap:14px;padding:12px 4px}
+.lbi h3{font-size:28px}
+.lbx{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+@media(max-width:760px){.lbox{grid-template-columns:1fr;padding:14px}.lbm{max-height:60vh;aspect-ratio:auto;height:60vh}}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Product preview">
+  <button class="lbx" id="lbx" aria-label="Close">×</button>
+  <div class="lbox"><div class="lbm" id="lbm"></div>
+    <div class="lbi"><p class="eyebrow">Rehni</p><h3 id="lbt"></h3><div class="price" id="lbp"></div>
+      <p class="lede" style="font-size:15px">Want it in your size? Message us and we'll confirm availability and delivery.</p>
+      <a class="btn btn-wa" id="lbw" href="#"><svg class="wa-ico"><use href="#wa"/></svg>Order on WhatsApp</a>
+      <a class="btn btn-line" href="#join">Get notified of restocks</a></div></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol></svg>
+
+<script>
+{
+/* ====== EDIT HERE: products & links ====== */
+const WA = '919355440654';
+const IMG = 'https://cms.microhub.in/uploads/organisation/002189791805/';
+/* VIDEO SYSTEM: put .mp4 files in the "videos" folder and write the file name in `v`.
+   Example: v:'videos/maroon-coord.mp4'. Empty = photo with slow zoom. Keep each video under ~3 MB, 9:16 or 3:4. */
+const coords = [
+  {n:'Rehni Maroon & Navy Paisley Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785138801_dfa97ffb826c40a9b945-1785138801.webp', v:''},
+  {n:'Rehni Black Floral & Stripe Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785138865_f84fcb8ccf6fa4db148f-1785138865.webp', v:''},
+  {n:'Rehni Royal Navy Paisley Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1785139313_4a0de89772b06778ed73-1785139313.webp', v:''},
+  {n:'Rehni Midnight Heritage Co-ord', p:'₹2,499', w:'₹2,999', off:'-17%', img:IMG+'product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp', v:''},
+];
+const kurta = {n:'Green Floral Embroidered Kurta', p:'₹1,299', w:'₹1,899', img:IMG+'product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp', v:''};
+const HERO_VIDEO = '';   // e.g. 'videos/hero.mp4' (plays inside the arch)
+const CARD_VIDEO = '';   // small "Watch it move" card in the hero
+const kidsImgs = ['rehni/product/items/1784533340_a2ba7f9a151cc687a222.webp','rehni/product/items/1784533365_3a69580d9274a6e64c8e.webp','rehni/product/items/1784533463_efaeedfee536e27f8788.webp'];
+const cats = [
+  ['Co-ord Sets', IMG+'product/items/1785138865_f84fcb8ccf6fa4db148f-1785138865.webp'],
+  ['Kurta Sets', IMG+'product/items/1783433817_6a888a9ff107bcf6786b-1783433817.webp'],
+  ['Indo-Western', IMG+'product/items/1783432740_6a3375f340b2e1b3ac81-1783432740.webp'],
+  ['NYD Kids', IMG+kidsImgs[0]],
+];
+
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const waLink = msg => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+const waSvg = '<svg class="wa-ico"><use href="#wa"/></svg>';
+
+document.getElementById('mq').innerHTML = Array(2).fill(['Kurta Sets','Co-ord Sets','Indo-Western','Kurti & Bottom','NYD Kids'].map(w=>`<span>${w}</span><span>✦</span>`).join('')).join('');
+
+document.getElementById('catGrid').innerHTML = cats.map(([n,i],k)=>`<a class="cat rv d${k}" href="#shop"><div class="arch ph"><img loading="lazy" src="${i}" alt="${esc(n)}"></div><h3>${esc(n)}</h3><span>Explore →</span></a>`).join('');
+
+const vid = (v,poster,cls='') => `<video class="${cls}" muted loop playsinline preload="none" poster="${poster}" data-src="${v}"></video>`;
+const media = (c,cls='') => c.v ? vid(c.v,c.img,cls) : `<img loading="lazy" src="${c.img}" alt="${esc(c.n)}">`;
+
+/* hero videos */
+if (HERO_VIDEO) document.querySelector('.media .arch').innerHTML = vid(HERO_VIDEO,'https://rehni.in/assets/image/hero_img.jpeg','auto');
+if (CARD_VIDEO) document.querySelector('.vcard .v').innerHTML = vid(CARD_VIDEO,coords[0].img,'auto');
+
+document.getElementById('prodGrid').innerHTML = coords.map((c,k)=>`
+  <article class="card rv d${k}" data-i="${k}">
+    <div class="m ph">${media(c,'hover')}
+      ${c.v?'<span class="chip">Video</span>':''}<span class="off">${c.off}</span>
+      <div class="acts"><a class="btn btn-light" href="#">Quick add</a><a class="btn wa-btn" aria-label="Order ${esc(c.n)} on WhatsApp" href="${waLink(`Hi Rehni, I'd like to order: ${c.n} (${c.p})`)}">${waSvg}</a></div>
+    </div>
+    <h3>${esc(c.n)}</h3><div class="price"><b>${c.p}</b><s>${c.w}</s></div>
+  </article>`).join('');
+
+const all = [...coords, kurta];
+document.getElementById('reels').innerHTML = all.map((c,k)=>`
+  <div class="reel ph" data-i="${k}" role="button" tabindex="0" aria-label="Play ${esc(c.n)}">${media(c,'auto')}<span class="play">▶</span><a class="btn btn-light" href="#" data-open="${k}">Shop this look</a></div>`).join('');
+
+/* lightbox */
+const lb=document.getElementById('lb'), lbm=document.getElementById('lbm');
+const openLB = i => { const c=all[i];
+  lbm.innerHTML = c.v ? `<video src="${c.v}" poster="${c.img}" autoplay muted loop playsinline controls></video>` : `<img src="${c.img}" alt="${esc(c.n)}">`;
+  document.getElementById('lbt').textContent=c.n;
+  document.getElementById('lbp').innerHTML=`<b>${esc(c.p)}</b><s>${esc(c.w||'')}</s>`;
+  document.getElementById('lbw').href=waLink(`Hi Rehni, I'd like to order: ${c.n} (${c.p})`);
+  lb.classList.add('open'); document.body.style.overflow='hidden'; };
+const closeLB=()=>{lb.classList.remove('open');lbm.innerHTML='';document.body.style.overflow='';};
+document.getElementById('lbx').onclick=closeLB;
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();});
+document.getElementById('reels').addEventListener('click',e=>{const r=e.target.closest('.reel');if(!r)return;e.preventDefault();openLB(+r.dataset.i);});
+document.getElementById('reels').addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('.reel');if(r)openLB(+r.dataset.i);}});
+document.getElementById('prodGrid').addEventListener('click',e=>{if(e.target.closest('.wa-btn'))return;const c=e.target.closest('.card');if(!c)return;e.preventDefault();openLB(+c.dataset.i);});
+
+/* videos: autoplay when on screen, cards play on hover */
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(!v.classList.contains('hover'))v.play().catch(()=>{});}else v.pause();}),{threshold:.25});
+document.querySelectorAll('video[data-src]').forEach(v=>vio.observe(v));
+document.querySelectorAll('.card').forEach(c=>{const v=c.querySelector('video');if(!v)return;
+  c.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{});});
+  c.addEventListener('mouseleave',()=>{v.pause();v.currentTime=0;});});
+
+document.getElementById('kids').innerHTML = kidsImgs.map(p=>`<a class="ph rv" href="#"><img loading="lazy" src="${IMG+p}" alt="NYD kids wear"></a>`).join('');
+
+/* WhatsApp prefilled messages */
+document.querySelectorAll('a.wa[data-msg]').forEach(a=>a.href = waLink(a.dataset.msg));
+
+/* header shadow on scroll */
+const hdr = document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* detail zoom tied to scroll */
+const z = document.getElementById('zimg'), zs = document.getElementById('zoom');
+const zoom = ()=>{const r=zs.getBoundingClientRect(),vh=innerHeight;const t=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));z.style.setProperty('--z',(1+t*1.2).toFixed(3));};
+addEventListener('scroll',zoom,{passive:true}); zoom();
+
+/* 360 drag (single photo = tilt preview; add 24–36 frames for full spin) */
+const stage=document.getElementById('stage'), turn=document.getElementById('turn');
+let down=false,x0=0,rot=0,base=0;
+stage.addEventListener('pointerdown',e=>{down=true;x0=e.clientX;base=rot;stage.setPointerCapture(e.pointerId);});
+stage.addEventListener('pointermove',e=>{if(!down)return;rot=Math.max(-35,Math.min(35,base+(e.clientX-x0)/4));turn.style.transform=`rotateY(${rot}deg)`;});
+const up=()=>{down=false;rot=0;turn.style.transform='rotateY(0deg)';};
+stage.addEventListener('pointerup',up); stage.addEventListener('pointercancel',up);
+
+/* size buttons */
+document.getElementById('sizes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#sizes button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
+}
+</script>
+</body>
+</html>
